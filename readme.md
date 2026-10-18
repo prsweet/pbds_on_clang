@@ -1,10 +1,8 @@
+# **std with pbds**
+
+This includes the stdc++.h header and pbds DS from GCC for clang. This is as per the structure accepted by online judges like Codeforces, Atcoder...
+
 # **How to clone it**
 
-Remove anything that's there inside the include folder and then clone the repo directly inside `/usr/local/include`:
-
-```bash
-cd /usr/local/include
-git clone https://github.com/prsweet/pbds-for-clang.git .
-```
-
-If you have something that's important to you, clone it somewhere else and copy the file structure as is, because the same structure is in GCC and hence required by online judges like Codeforces, Atcoder...
+clone the repo directly inside `/usr/local/include`,
+Note: Remove existing bits or ext folder that's there inside the include folder.
